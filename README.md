@@ -6,7 +6,7 @@ A clean and practical grocery shopping list app built with Flutter. Add items wi
 
 ## 🎬 Demo
 
-
+https://github.com/user-attachments/assets/886e8b72-25ec-40e3-a231-43956821030f
 
 ---
 
